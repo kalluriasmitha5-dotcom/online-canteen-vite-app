@@ -1,0 +1,16 @@
+.Drinks{
+    background-color: white;
+    padding: 20px;
+    font-family: 'Magneto', sans-serif;
+    color:red;
+}
+.drink{
+    color: rgb(138, 12, 12);
+}
+.food-image {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}

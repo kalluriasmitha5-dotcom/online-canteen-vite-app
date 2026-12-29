@@ -1,0 +1,34 @@
+.Snacks{
+    background-color: white;
+    padding: 20px;
+    font-family: 'Magneto', sans-serif;
+    color:red;
+}
+.Snack{
+    color:rgba(118, 18, 18, 0.81)
+
+}
+.page {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 750px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background-color: #fff5f0;
+    border: 2px solid #e5b8a8;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.food-image {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}

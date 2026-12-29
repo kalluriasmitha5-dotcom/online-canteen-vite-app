@@ -1,0 +1,31 @@
+header{
+  background-color: white;
+}
+div{
+  background-color:white;
+}
+h1{
+  color: red;
+}
+button{
+  background-color: white;
+  color: rgb(122, 26, 26);
+  border: 2px solid rgb(134, 16, 16);
+  padding: 10px;
+  border-radius: 5px;
+ display: inline-block;
+   margin: 4px 5px;
+}
+button:hover{
+  background-color: red;
+  color:brown;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  max-width: none;
+  margin: 0;
+  padding: 20px;
+  background-color: white;
+}

@@ -1,0 +1,94 @@
+.Login {
+  background-color: white;
+  color:rgb(199, 16, 16);
+  font-family: 'Harlow Solid Italic', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+.login-home{
+    background-color:rgb(238, 18, 18);
+    color: black;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    font-family: 'Magneto', sans-serif;
+    border-radius: 50px;
+   display: block;
+  margin-right: auto; 
+}
+
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-family: Arial, sans-serif;
+  width: 280px; 
+  align-items: center;
+}
+
+.login-form input {
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+}
+
+.login-form button {
+  width: 120px; 
+  padding: 8px 16px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  background-color: rgb(238, 18, 18);
+}
+
+#signup-toggle {
+  display: none;
+}
+
+.signup-btn {
+  background-color: rgb(238, 18, 18);
+  color: rgb(56, 55, 55);
+  width: 120px;
+  padding: 8px 16px;
+  border-radius: 50px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.signup-form {
+    display: none;
+  margin-top: 20px;
+}
+
+#signup-toggle:checked ~ .signup-form {
+  display: flex;
+}
+
+.login-btn-container {
+  display: flex;
+  gap: 10px;
+  font-family: Arial, sans-serif;
+
+
+}
+.login-form {
+    width: 250px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid rgb(199, 13, 16);
+    border-radius: 10px;
+}
+.signup-form h2 {
+    color: red;
+    text-align: center;
+}
